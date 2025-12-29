@@ -1,16 +1,32 @@
-## Hi there 👋
+# 👋 Hey, I'm **Bossman**
+I'm a dev who builds things for fun, and I like cats a lot.
 
-<!--
-**CatDevelopers/CatDevelopers** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+-=-=-=-
 
-Here are some ideas to get you started:
+## 🤯 About Me
+- **Name:** Bossman  
+- **Best Project:** **ServerGenAI**  
+- **Discord:** `cat.developer`  
+- **GitHub:** [CatDevelopers](https://github.com/CatDevelopers)  
+- I enjoy experimenting and learning by doing
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+-=-=-=-
+
+## 🛠️ Tech & Skills
+- **Python** (favorite language)
+- **C#** (Unity, tools, apps)
+- Discord bots & automation
+- Reverse engineering
+- Desktop apps, game tools, and random utilities
+
+-=-=-=-
+
+## 🔥 Projects
+- **ServerGenAI** – A Discord bot focused on AI-powered server creation  
+  *(first public project)*
+
+-=-=-=-
+
+## 📫 Contact
+- Discord: **`cat.developer`**
+- GitHub: **`CatDevelopers`**
